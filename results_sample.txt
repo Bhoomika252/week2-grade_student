@@ -1,0 +1,12 @@
+STUDENT GRADE CALCULATOR RESULTS
+==================================================
+Name    : Bhoomika M N
+Average : 97.00
+Grade   : A
+Comment : Excellent! Keep up the great work!
+--------------------------------------------------
+Name    : suma m
+Average : 96.00
+Grade   : A
+Comment : Excellent! Keep up the great work!
+--------------------------------------------------
